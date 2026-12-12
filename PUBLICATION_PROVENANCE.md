@@ -10,8 +10,10 @@
 | Tagged commit | `52dc244e4a1541dd353afd111cac08b41f882447` |
 | Pre-release | True |
 | Immutable release | False |
-| Version DOI | Pending |
-| Paper and original figures | All rights reserved |
+| Figshare version DOI | [10.6084/m9.figshare.35304436.v1](https://doi.org/10.6084/m9.figshare.35304436.v1) |
+| Figshare publication (UTC) | 2026-12-12T05:54:15Z |
+| Rights at initial GitHub release | All rights reserved |
+| Subsequent Figshare grant for original text and figures | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party materials retain their respective rights. |
 
 ## Release asset fingerprints
 
