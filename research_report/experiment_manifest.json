@@ -1,0 +1,73 @@
+{
+  "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd",
+  "version": "v0.9.0",
+  "author": "Joannahenrydi",
+  "reference_date": "2026-12-12",
+  "seeds": {
+    "terminal_reference_mc": 17,
+    "standardized_notes": 17
+  },
+  "experiments": [
+    {
+      "entry": "baseline.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "diagnostics.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "reproduce_risk.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "model_validation.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "risk_limits.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "regime_comparison.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "decision_boundaries.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "substitution.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "real_data/pipeline.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "real_data/calibrate.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "real_data/quote_audit.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "real_data/experiments.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "real_data/illustrations.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    },
+    {
+      "entry": "real_data/counterfactual.py",
+      "source_commit": "8182e2c82cae98a6493b21af332ba55f865fcecd"
+    }
+  ],
+  "source_hashes": {
+    "fred": "7db14996745f2a5999ddf3b64d702f05242855d885ad786ec139c6453a9ff2a7",
+    "jpm_stock": "0d4874cb92b92b4ef4643a913313a97a675119e800b1fff8617eaa4852d4a7a2",
+    "sec": "92980e341d89c4fa2a15026fc64b9b3d04524047ff4b9cc7a1d844c19111f87d"
+  }
+}

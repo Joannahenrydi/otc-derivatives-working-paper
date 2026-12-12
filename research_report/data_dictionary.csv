@@ -1,0 +1,175 @@
+dataset,field,description
+real_data/coverage.csv,series,series
+real_data/coverage.csv,first,first
+real_data/coverage.csv,last,last
+real_data/coverage.csv,observations,observations
+real_data/coverage.csv,union_dates,union dates
+real_data/coverage.csv,missing_on_union,missing on union
+real_data/matched-severity.csv,year,year
+real_data/matched-severity.csv,historical,historical
+real_data/matched-severity.csv,lots,lots
+real_data/matched-severity.csv,observations,observations
+real_data/matched-severity.csv,greeks_loss,greeks loss
+real_data/matched-severity.csv,full_loss,"Positive full revaluation loss, USD"
+real_data/quote-audit.csv,date,date
+real_data/quote-audit.csv,method,method
+real_data/quote-audit.csv,group,group
+real_data/quote-audit.csv,n,n
+real_data/quote-audit.csv,mae,Mean absolute midpoint price error in index points
+real_data/quote-audit.csv,bias,bias
+real_data/quote-audit.csv,inside,inside
+real_data/quote-audit.csv,mean_spread,mean spread
+real_data/quote-audit.csv,mean_nearest_gap,mean nearest gap
+real_data/controlled-cells.csv,entity,entity
+real_data/controlled-cells.csv,year,year
+real_data/controlled-cells.csv,model,model
+real_data/controlled-cells.csv,capital_cap,capital cap
+real_data/controlled-cells.csv,liquidity_cap,liquidity cap
+real_data/controlled-cells.csv,historical,historical
+real_data/controlled-cells.csv,funding,funding
+real_data/controlled-cells.csv,budget,budget
+real_data/controlled-cells.csv,execution,execution
+real_data/controlled-cells.csv,capital_reference,capital reference
+real_data/controlled-cells.csv,liquidity_reference,liquidity reference
+real_data/controlled-cells.csv,lots,lots
+real_data/controlled-cells.csv,objective,objective
+real_data/controlled-cells.csv,full_loss,"Positive full revaluation loss, USD"
+real_data/controlled-cells.csv,breach,"Excess loss above common limit, USD"
+real_data/original-base-matched-severity.csv,year,year
+real_data/original-base-matched-severity.csv,historical,historical
+real_data/original-base-matched-severity.csv,lots,lots
+real_data/original-base-matched-severity.csv,observations,observations
+real_data/original-base-matched-severity.csv,greeks_loss,greeks loss
+real_data/original-base-matched-severity.csv,full_loss,"Positive full revaluation loss, USD"
+real_data/us_institution_facts.csv,entity,entity
+real_data/us_institution_facts.csv,scope,scope
+real_data/us_institution_facts.csv,period_end,period end
+real_data/us_institution_facts.csv,period_start,period start
+real_data/us_institution_facts.csv,metric,metric
+real_data/us_institution_facts.csv,value,value
+real_data/us_institution_facts.csv,unit,unit
+real_data/us_institution_facts.csv,filed,filed
+real_data/us_institution_facts.csv,form,form
+real_data/us_institution_facts.csv,accession,accession
+real_data/us_institution_facts.csv,page,page
+real_data/us_institution_facts.csv,source,source
+real_data/institution-scale-allocation.csv,entity,entity
+real_data/institution-scale-allocation.csv,asof,asof
+real_data/institution-scale-allocation.csv,shock_year,shock year
+real_data/institution-scale-allocation.csv,scenario_count,scenario count
+real_data/institution-scale-allocation.csv,funding_rate,funding rate
+real_data/institution-scale-allocation.csv,scope,scope
+real_data/institution-scale-allocation.csv,model,model
+real_data/institution-scale-allocation.csv,capital_cap,capital cap
+real_data/institution-scale-allocation.csv,liquidity_cap,liquidity cap
+real_data/institution-scale-allocation.csv,capital_reference,capital reference
+real_data/institution-scale-allocation.csv,liquidity_reference,liquidity reference
+real_data/institution-scale-allocation.csv,feasible_count,feasible count
+real_data/institution-scale-allocation.csv,feasible_books,feasible books
+real_data/institution-scale-allocation.csv,optimal_books,optimal books
+real_data/institution-scale-allocation.csv,statutory_capital,Missing where legal basis unverified
+real_data/institution-scale-allocation.csv,full_breach,full breach
+real_data/institution-scale-allocation.csv,lots,lots
+real_data/institution-scale-allocation.csv,capital,capital
+real_data/institution-scale-allocation.csv,liquidity,liquidity
+real_data/institution-scale-allocation.csv,funding,funding
+real_data/institution-scale-allocation.csv,transaction_cost,transaction cost
+real_data/institution-scale-allocation.csv,profit,profit
+real_data/institution-scale-allocation.csv,greeks,greeks
+real_data/institution-scale-allocation.csv,full,Signed joint USD P&L in replay
+real_data/observed-shock-replay.csv,start,start
+real_data/observed-shock-replay.csv,end,end
+real_data/observed-shock-replay.csv,asof,asof
+real_data/observed-shock-replay.csv,full,Signed joint USD P&L in replay
+real_data/observed-shock-replay.csv,greeks,greeks
+real_data/observed-shock-replay.csv,spot,spot
+real_data/observed-shock-replay.csv,volatility,volatility
+real_data/observed-shock-replay.csv,rate,rate
+real_data/observed-shock-replay.csv,credit_spread,credit spread
+real_data/observed-shock-replay.csv,usd_per_foreign,usd per foreign
+real_data/hk_interim.csv,entity,entity
+real_data/hk_interim.csv,scope,scope
+real_data/hk_interim.csv,period_end,period end
+real_data/hk_interim.csv,period_start,period start
+real_data/hk_interim.csv,unit,unit
+real_data/hk_interim.csv,assets,assets
+real_data/hk_interim.csv,equity,equity
+real_data/hk_interim.csv,net_profit,net profit
+real_data/hk_interim.csv,source,source
+real_data/standardized-contracts.csv,date,date
+real_data/standardized-contracts.csv,spot,spot
+real_data/standardized-contracts.csv,vol,vol
+real_data/standardized-contracts.csv,rate,rate
+real_data/standardized-contracts.csv,fx,fx
+real_data/standardized-contracts.csv,foreign_rate,foreign rate
+real_data/standardized-contracts.csv,initial_spot,initial spot
+real_data/standardized-contracts.csv,dividend,dividend
+real_data/standardized-contracts.csv,fx_strike,fx strike
+real_data/standardized-contracts.csv,fixed_rate,fixed rate
+real_data/standardized-contracts.csv,family,family
+real_data/standardized-contracts.csv,pv_usd,pv usd
+real_data/standardized-contracts.csv,mc_se,mc se
+real_data/quote-validation.csv,days,days
+real_data/quote-validation.csv,held_out,held out
+real_data/quote-validation.csv,mae_points,mae points
+real_data/quote-validation.csv,mean_half_spread,mean half spread
+real_data/quote-validation.csv,inside_count,inside count
+real_data/original-base-controlled-cells.csv,entity,entity
+real_data/original-base-controlled-cells.csv,year,year
+real_data/original-base-controlled-cells.csv,model,model
+real_data/original-base-controlled-cells.csv,capital_cap,capital cap
+real_data/original-base-controlled-cells.csv,liquidity_cap,liquidity cap
+real_data/original-base-controlled-cells.csv,historical,historical
+real_data/original-base-controlled-cells.csv,funding,funding
+real_data/original-base-controlled-cells.csv,budget,budget
+real_data/original-base-controlled-cells.csv,execution,execution
+real_data/original-base-controlled-cells.csv,capital_reference,capital reference
+real_data/original-base-controlled-cells.csv,liquidity_reference,liquidity reference
+real_data/original-base-controlled-cells.csv,lots,lots
+real_data/original-base-controlled-cells.csv,objective,objective
+real_data/original-base-controlled-cells.csv,full_loss,"Positive full revaluation loss, USD"
+real_data/original-base-controlled-cells.csv,breach,"Excess loss above common limit, USD"
+data/products.csv,asset_class,asset class
+data/products.csv,product_family,product family
+data/products.csv,valuation_method,valuation method
+data/products.csv,product_id,product id
+data/products.csv,payoff_type,payoff type
+data/products.csv,underlying,underlying
+data/products.csv,settlement_type,settlement type
+data/products.csv,pricing_engine,pricing engine
+data/products.csv,implementation_status,implementation status
+data/products.csv,structure_profile,structure profile
+data/firm_financials.csv,entity,entity
+data/firm_financials.csv,year,year
+data/firm_financials.csv,unit,unit
+data/firm_financials.csv,assets,assets
+data/firm_financials.csv,equity,equity
+data/firm_financials.csv,revenue_and_other_income,revenue and other income
+data/firm_financials.csv,operating_profit,operating profit
+data/firm_financials.csv,net_profit,net profit
+data/firm_financials.csv,source,source
+data/provisions.csv,id,id
+data/provisions.csv,event_id,event id
+data/provisions.csv,status,status
+data/provisions.csv,scope,scope
+data/provisions.csv,proposal,proposal
+data/provisions.csv,source,source
+data/provisions.csv,locator,locator
+data/events.csv,event_id,event id
+data/events.csv,date,date
+data/events.csv,kind,kind
+data/events.csv,description,description
+data/events.csv,source,source
+data/events.csv,locator,locator
+data/market_snapshot.csv,asset_class,asset class
+data/market_snapshot.csv,series,series
+data/market_snapshot.csv,date,date
+data/market_snapshot.csv,value,value
+data/market_snapshot.csv,unit,unit
+data/market_snapshot.csv,source,source
+data/market_history_2025.csv,observation_date,observation date
+data/market_history_2025.csv,SP500,SP500
+data/market_history_2025.csv,DEXHKUS,DEXHKUS
+data/market_history_2025.csv,DGS10,DGS10
+data/market_history_2025.csv,BAMLH0A0HYM2,BAMLH0A0HYM2
+data/market_history_2025.csv,DCOILWTICO,DCOILWTICO

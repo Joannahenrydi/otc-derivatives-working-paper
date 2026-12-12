@@ -1,0 +1,5 @@
+id,event_id,status,scope,proposal,source,locator
+P01,E03,proposed,Licensed corporations conducting OTC derivatives business,Revise capital treatment with reference to banking and Basel changes,https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR111,Paragraphs 1-2
+P02,E03,proposed,Inter-dealer brokers,Lower proposed capital requirements,https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR111,Paragraph 2
+P03,E03,proposed,Licensed corporations,Simplify transfer pricing treatment,https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR111,Paragraph 2
+P04,E03,draft_guidance,Market risk internal models,Guidance for internal model capital calculations and model risk management,https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR111,Note 1

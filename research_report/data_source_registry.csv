@@ -1,0 +1,15 @@
+series,first,last,observations,union_dates,missing_on_union,units,convention,downloaded,url,rights
+SP500,2016-12-12,2026-12-11,2514,3062,548,index points,New York close,2026-12-12,https://fred.stlouisfed.org/series/SP500,Source-specific terms; raw data excluded
+VIXCLS,2015-01-02,2026-12-10,3037,3062,25,annualized percent,US close,2026-12-12,https://fred.stlouisfed.org/series/VIXCLS,Source-specific terms; raw data excluded
+DGS10,2015-01-02,2026-12-10,2986,3062,76,percent,US business date,2026-12-12,https://fred.stlouisfed.org/series/DGS10,Source-specific terms; raw data excluded
+BAMLH0A0HYM2,2023-12-12,2026-12-10,786,3062,2276,percent,US close,2026-12-12,https://fred.stlouisfed.org/series/BAMLH0A0HYM2,Source-specific terms; raw data excluded
+DEXHKUS,2015-01-02,2026-12-04,2980,3062,82,HKD per USD,New York noon,2026-12-12,https://fred.stlouisfed.org/series/DEXHKUS,Source-specific terms; raw data excluded
+DCOILWTICO,2015-01-02,2026-12-08,2980,3062,82,USD per barrel,US business date,2026-12-12,https://fred.stlouisfed.org/series/DCOILWTICO,Source-specific terms; raw data excluded
+SOFR,2018-04-03,2026-12-10,2170,3062,892,percent,US business date,2026-12-12,https://fred.stlouisfed.org/series/SOFR,Source-specific terms; raw data excluded
+JPM,2015-01-02,2026-12-11,3004,3062,58,USD per share,New York close,2026-12-12,https://query1.finance.yahoo.com/v8/finance/chart/JPM?period1=1420070400&period2=1797120000&interval=1d,Source-specific terms; raw data excluded
+SPXW 2023-08-25,,,,,,,,2026-12-12,https://datashop.cboe.com/download/sample/217,See provider terms
+SPXW 2022-02-02,,,,,,,,2026-12-12,https://datashop.cboe.com/download/sample/215,See provider terms
+SEC CIK 19617,,,,,,,,2026-12-12,https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json,See provider terms
+CICC financial summary,,,,,,,,2026-12-12,https://www.cicc.com/upload/file/2025/04/01/ccb3aeab-9739-4169-aaa0-1d890bba7148.pdf#page=65,Issuer report; PDF page locator in URL
+CICC financial summary,,,,,,,,2026-12-12,https://www.cicc.com/upload/file/2026/03/31/703abe39-7567-4cdc-841c-dd49d5c5b42c.pdf#page=70,Issuer report; PDF page locator in URL
+CICC financial summary,,,,,,,,2026-12-12,https://www.cicc.com/upload/ucicsp/cicc-portal/upload/file/2026/09/11/7037ff3e-5d0d-4051-b307-ea996463ccd6.pdf#page=69,Issuer report; PDF page locator in URL

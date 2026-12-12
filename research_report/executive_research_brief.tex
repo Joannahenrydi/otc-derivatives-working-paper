@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,amssymb,xcolor,hyperref,float,caption,fancyhdr}
+\definecolor{navy}{HTML}{173452}\definecolor{teal}{HTML}{007E78}
+\hypersetup{colorlinks=true,linkcolor=navy,urlcolor=teal}
+\pagestyle{fancy}\fancyhf{}\lhead{\small Joannahenrydi}\rhead{\small Working Paper 0.9.0}\cfoot{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\captionsetup{font=small,labelfont=bf}\setcounter{tocdepth}{1}
+\begin{document}
+\section*{Executive research brief}Risk Measurement, Funding Economics, and Regulatory-Constrained Product Allocation in OTC Derivatives Markets\par Joannahenrydi, December 2026\par The decision boundary matters as much as the average pricing error. On one synthetic book a Greeks loss of USD 85.60 admits a trade under a USD 90 limit, while the full loss of USD 96.36 excludes it. On another grid point, both methods attain the same USD 6 objective with different holdings. The full model admits an additional optimum that uses less capital. Preserving all ties distinguishes resource efficiency from forgone profit.
+
+Real quotes test a different link in the argument. Adjacent training strikes predict bracketed option mids accurately relative to their quoted spreads. The two-date exercise validates local interpolation. Historical shocks applied to an unchanged book test stress behavior, and the funding and budget switches test operating choices. Neither exercise observes dealer profitability. The calibrated experiment challenges the generality of the original breach result.
+\begin{figure}[H]\centering\includegraphics[width=.92\linewidth]{figures/pdf/29.pdf}\caption{Liquidity-induced substitution. Full model, capital 120 and limit 270. At 45 and 50, lower-capital books enter the optimal set. Annual profit stays at four dollars. \textit{Source: liquidity-steps.csv.}}\label{fig:29}\end{figure}\clearpage\section*{Market and model validation}\begin{table}[H]\centering\small\begin{tabular}{lllll}
+\toprule
+Date & Holdouts & Inside & IV MAE & Price MAE\\\midrule
+2023-08-25 & 694 & 679 & 0.0296 & 0.0837\\
+2022-02-02 & 605 & 599 & 0.0251 & 0.0572\\
+\bottomrule\end{tabular}\caption{Cross-sectional errors in index points; validation targets were excluded from fitting.}\end{table}\begin{figure}[H]\centering\includegraphics[width=.92\linewidth]{figures/pdf/35.pdf}\caption{Breach counts under controlled replacements. Each single replacement changes one switch at the original base. Full-model selections satisfy their own limit by construction. \textit{Source: original-base-controlled-cells.csv.}}\label{fig:35}\end{figure}\textbf{Interpretation.} The shock family alone can remove violations at a fixed valuation base. The conditional design cannot estimate the frequency of real-world breaches. The institution study uses hypothetical books and accounting scale proxies.\end{document}

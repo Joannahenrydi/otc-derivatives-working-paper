@@ -1,0 +1,38 @@
+asset_class,product_family,valuation_method,product_id,payoff_type,underlying,settlement_type,pricing_engine,implementation_status,structure_profile
+Equity,Equity Forward,Cost of Carry,equity_forward,forward,equity price or index,cash or delivery per confirmation,forward_pv,limited_reference,bilateral
+Equity,Equity Futures,Cost of Carry,equity_futures,future,equity price or index,daily variation margin,futures_quote,limited_reference,listed
+Equity,Vanilla Call / Put,Black-Scholes / Heston,vanilla_call_put,vanilla_option,equity price or index,per contract schedule,option_pv,limited_reference,venue_dependent
+Equity,Equity Swap,Discounted Cash Flow,equity_swap,swap,equity price or index,per contract schedule,,catalog_only,bilateral
+Equity,Equity TRS,Cash Flow & Funding Model,equity_trs,total_return,equity price or index,per contract schedule,,catalog_only,bilateral
+Equity,Barrier Option,PDE / Monte Carlo,barrier_option,barrier,equity price or index,per contract schedule,,catalog_only,bilateral
+Equity,Asian Option,Monte Carlo,asian_option,average,equity price or index,per contract schedule,,catalog_only,bilateral
+Equity,Digital Option,Analytical / Monte Carlo,digital_option,digital,equity price or index,per contract schedule,,catalog_only,bilateral
+Equity,Basket / Worst-of Option,Multi-Asset Monte Carlo,basket_worst_of_option,basket,equity price or index,per contract schedule,,catalog_only,bilateral
+Equity,FCN,GBM / Heston,fcn,structured_note,equity price or index,per contract schedule,,catalog_only,structured
+Equity,Snowball / Autocallable,Monte Carlo / PDE,snowball_autocallable,autocall,equity price or index,per contract schedule,,catalog_only,structured
+Equity,Accumulator / Decumulator,Path-dependent Monte Carlo,accumulator_decumulator,accumulation,equity price or index,per contract schedule,,catalog_only,bilateral
+Equity,Variance / Volatility Swap,Replication / Stochastic Volatility,variance_volatility_swap,realized_variance,equity price or index,per contract schedule,,catalog_only,bilateral
+FX,FX Forward,Covered Interest Parity,fx_forward,forward,currency pair,cash or delivery per confirmation,forward_pv,limited_reference,bilateral
+FX,FX Futures,Cost of Carry,fx_futures,future,currency pair,daily variation margin,futures_quote,limited_reference,listed
+FX,NDF,Forward Pricing,ndf,fixing_difference,currency pair,cash fixing,,catalog_only,bilateral
+FX,FX Swap,FX Forward Curve,fx_swap,two_leg_exchange,currency pair,per contract schedule,,catalog_only,bilateral
+FX,FX Option,Garman-Kohlhagen,fx_option,vanilla_option,currency pair,per contract schedule,option_pv,limited_reference,venue_dependent
+FX,FX Barrier Option,Local Volatility / Monte Carlo,fx_barrier_option,barrier,currency pair,per contract schedule,,catalog_only,bilateral
+FX,TARF,Path-dependent Monte Carlo,tarf,target_redemption,currency pair,per contract schedule,,catalog_only,bilateral
+Rates,FRA,Forward Rate Model,fra,rate_difference,interest rate or curve,per contract schedule,,catalog_only,bilateral
+Rates,Interest Rate Futures,Forward Rate Model,interest_rate_futures,future,interest rate or curve,daily variation margin,,catalog_only,listed
+Rates,IRS,Multi-Curve Discounting,irs,fixed_float,interest rate or curve,per contract schedule,swap_legs,limited_reference,bilateral
+Rates,OIS,OIS Curve,ois,overnight_compounded,interest rate or curve,per contract schedule,,catalog_only,bilateral
+Rates,Cross-Currency Swap,Multi-Curve & Basis Model,cross_currency_swap,cross_currency,interest rate or curve,per contract schedule,,catalog_only,bilateral
+Rates,Interest Rate Cap / Floor,Black-76 / SABR,interest_rate_cap_floor,rate_option,interest rate or curve,per contract schedule,,catalog_only,bilateral
+Rates,Swaption,SABR / Hull-White,swaption,option_on_swap,interest rate or curve,per contract schedule,,catalog_only,bilateral
+Rates,CMS Swap,Convexity Adjustment,cms_swap,constant_maturity,interest rate or curve,per contract schedule,,catalog_only,bilateral
+Credit,Single-name CDS,Hazard Rate Model,single_name_cds,default_protection,reference credit,per contract schedule,,catalog_only,bilateral
+Credit,CDS Index,Credit Portfolio Model,cds_index,portfolio_default,reference credit,per contract schedule,,catalog_only,bilateral
+Credit,Credit TRS,Credit & Funding Model,credit_trs,total_return,reference credit,per contract schedule,,catalog_only,bilateral
+Credit,Credit-linked Note,Reduced-form Credit Model,credit_linked_note,credit_note,reference credit,per contract schedule,,catalog_only,structured
+Commodity,Commodity Forward / Futures,Cost of Carry,commodity_forward_futures,forward_or_future,commodity price,cash or delivery per confirmation,forward_pv|futures_quote,limited_reference,venue_dependent
+Commodity,Commodity Swap,Forward Curve Model,commodity_swap,fixed_float,commodity price,per contract schedule,,catalog_only,bilateral
+Commodity,Commodity Option,Black-76 / Stochastic Volatility,commodity_option,vanilla_option,commodity price,per contract schedule,,catalog_only,venue_dependent
+Commodity,Commodity Asian Option,Monte Carlo,commodity_asian_option,average,commodity price,per contract schedule,,catalog_only,bilateral
+Multi-Asset,Hybrid Structured Products,Joint Multi-Asset Simulation,hybrid_structured_products,hybrid,joint reference basket,per contract schedule,,catalog_only,structured

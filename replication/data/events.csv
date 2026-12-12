@@ -1,0 +1,9 @@
+event_id,date,kind,description,source,locator
+E01,2015-07-17,consultation,OTCD capital framework consultation,https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR111,Note 2
+E02,2017-07-24,further_consultation,Framework conclusions and further proposals,https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR111,Note 2
+E03,2025-07-14,consultation,English FRR amendments and associated guidelines,https://apps.sfc.hk/edistributionWeb/gateway/EN/consultation/doc?refNo=25CP8,Consultation package
+E04,2025-10-13,deadline,English consultation submission deadline as announced,https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR111,Closing paragraph
+E05,2025-11-07,consultation,Chinese text of draft amendments,https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/listing-and-takeovers/doc?refNo=25EC58,Opening paragraph
+E06,2026-02-06,deadline,Chinese text submission deadline as announced,https://apps.sfc.hk/edistributionWeb/api/news/list-content?lang=EN&refNo=25PR189,Closing paragraph
+E07,2026-07-13,notice,Licensing and FRR transition webinar announced,https://apps.sfc.hk/edistributionWeb/api/circular/list-content/circular/intermediaries/supervision/doc?lang=EN&refNo=26EC41,Objectives and rundown
+E08,2026-08-14,scheduled,Webinar scheduled in July notice,https://apps.sfc.hk/edistributionWeb/api/circular/list-content/circular/intermediaries/supervision/doc?lang=EN&refNo=26EC41,Opening paragraph
